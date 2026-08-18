@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ccbc015d83368b50c9a1a6d0deaad303" label="custom table" max_length="40" name="x_1770938_test_custom_talbe" type="collection">
+        <element label="Group" max_length="32" name="group" reference="sys_user_group" type="reference"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element label="Approver" max_length="32" name="approver" reference="sys_user_group" type="reference"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="approver"/>
+        </index>
+        <index name="index2">
+            <element name="group"/>
+        </index>
+    </element>
+</database>
