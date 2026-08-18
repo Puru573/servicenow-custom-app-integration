@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action">
+  <sys_ui_action action="INSERT_OR_UPDATE">
+    <sys_id>bad84ff597a24ecfad46d24e58ada57c</sys_id>
+    <sys_scope display_value="x_1770938_test">afe20d1983f28b50c9a1a6d0deaad3fe</sys_scope>
+    <sys_update_name>sys_ui_action_bad84ff597a24ecfad46d24e58ada57c</sys_update_name>
+    <action_name>create_new_incident</action_name>
+    <active>true</active>
+    <client/>
+    <client_script_v2/>
+    <comments/>
+    <condition/>
+    <form_action>true</form_action>
+    <form_button>true</form_button>
+    <form_button_v2>false</form_button_v2>
+    <form_context_menu>false</form_context_menu>
+    <form_link>false</form_link>
+    <form_menu_button_v2>false</form_menu_button_v2>
+    <form_style>primary</form_style>
+    <format_for_configurable_workspace>false</format_for_configurable_workspace>
+    <hint/>
+    <isolate_script>false</isolate_script>
+    <list_action>true</list_action>
+    <list_banner_button>true</list_banner_button>
+    <list_button>false</list_button>
+    <list_choice>false</list_choice>
+    <list_context_menu>false</list_context_menu>
+    <list_link>false</list_link>
+    <list_save_with_form_button>false</list_save_with_form_button>
+    <list_style>primary</list_style>
+    <messages/>
+    <name>Create New Incident</name>
+    <onclick/>
+    <order>100</order>
+    <script><![CDATA[var gr = new GlideRecord('incident');
+gr.initialize();
+gr.short_description = 'New incident created via UI Action';
+gr.description = 'This incident was automatically created by clicking the Create New Incident button.';
+gr.urgency = 3;
+gr.impact = 3;
+var newSysId = gr.insert();
+
+gs.addInfoMessage('New incident created: ' + gr.number);
+action.setRedirectURL(gr);]]></script>
+    <show_insert>true</show_insert>
+    <show_multiple_update>false</show_multiple_update>
+    <show_query>false</show_query>
+    <show_update>true</show_update>
+    <sys_name>Create New Incident</sys_name>
+    <sys_overrides/>
+    <table>incident</table>
+    <ui11_compatible>false</ui11_compatible>
+    <ui16_compatible>false</ui16_compatible>
+  </sys_ui_action>
+</record_update>
